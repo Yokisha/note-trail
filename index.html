@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note Trail</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header>
+<h1>Note Trail</h1>
+<p>Ask your notes a question. Everything stays in this browser tab.</p>
+<label class="files">Choose notes <input id="files" type="file" accept=".md,.txt" multiple></label>
+<span id="status" role="status"></span>
+</header>
+<form>
+<input id="question" aria-label="Question" placeholder="How are sections ranked?" required>
+<button>Ask</button>
+</form>
+<main id="answers" aria-live="polite"></main>
+</body>
+</html>
